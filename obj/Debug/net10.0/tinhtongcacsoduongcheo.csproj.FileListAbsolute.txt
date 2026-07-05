@@ -1,0 +1,14 @@
+D:\IGD\tinhtongcacsoduongcheo\bin\Debug\net10.0\tinhtongcacsoduongcheo.exe
+D:\IGD\tinhtongcacsoduongcheo\bin\Debug\net10.0\tinhtongcacsoduongcheo.deps.json
+D:\IGD\tinhtongcacsoduongcheo\bin\Debug\net10.0\tinhtongcacsoduongcheo.runtimeconfig.json
+D:\IGD\tinhtongcacsoduongcheo\bin\Debug\net10.0\tinhtongcacsoduongcheo.dll
+D:\IGD\tinhtongcacsoduongcheo\bin\Debug\net10.0\tinhtongcacsoduongcheo.pdb
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\tinhtongcacsoduongcheo.GeneratedMSBuildEditorConfig.editorconfig
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\tinhtongcacsoduongcheo.AssemblyInfoInputs.cache
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\tinhtongcacsoduongcheo.AssemblyInfo.cs
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\tinhtongcacsoduongcheo.csproj.CoreCompileInputs.cache
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\tinhtongcacsoduongcheo.dll
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\refint\tinhtongcacsoduongcheo.dll
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\tinhtongcacsoduongcheo.pdb
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\tinhtongcacsoduongcheo.genruntimeconfig.cache
+D:\IGD\tinhtongcacsoduongcheo\obj\Debug\net10.0\ref\tinhtongcacsoduongcheo.dll
